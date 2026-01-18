@@ -1,0 +1,16 @@
+/ (repo)
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   ├── map.js        # mapa + render
+│   ├── gps.js        # localização
+│   ├── pois.js       # lógica dos pontos
+│   └── events.js     # regras (futuro)
+├── data/
+│   └── pois.json     # SEU BANCO
+└── icons/
+    ├── hospital.png
+    ├── police.png
+    ├── transport.png
+    └── food.png

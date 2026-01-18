@@ -1,0 +1,15 @@
+/
+├── index.html
+├── js/
+│   ├── map.js          # mapa + GPS
+│   ├── pois.js         # POIs automáticos + manuais
+│   ├── geocoding.js    # busca por endereço
+│   └── icons.js        # ícones por categoria
+├── data/
+│   └── manual_pois.json
+└── assets/
+    └── icons/
+        ├── hospital.png
+        ├── police.png
+        ├── pharmacy.png
+        └── default.png
